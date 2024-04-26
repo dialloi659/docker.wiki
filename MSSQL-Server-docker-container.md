@@ -19,7 +19,7 @@ docker run -e "ACCEPT_EULA=y" -e "MSSQL_SA_PASSWORD=sa" -p 1433:1433 -d --name d
 ```
 
 - `-e "ACCEPT_EULA=y"`: Agrees to SQL Server's license terms.
-- `-e "MSSQL_SA_PASSWORD=sa"`: Sets the SA (admin) password. Change `'sa'` to your liking.
+- -e "MSSQL_SA_PASSWORD=StrongPwd123!": Sets the SA (admin) password. This password must meet SQL Server password requirements, such as containing upper and lowercase letters, digits, and special characters.
 - `-p 1433:1433`: Maps port 1433 from your machine to the container for SQL Server access.
 - `-d`: Runs the container in the background.
 - `--name dev-sqlserver`: Gives the container a name for easy reference.
