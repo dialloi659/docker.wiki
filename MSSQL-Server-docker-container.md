@@ -48,3 +48,5 @@ Now, suppose you want to add a new user. Here's how:
 4. Grant the user permissions using `GRANT` statements as needed.
 
 That's it! You're all set with your SQL Server container, ready to rock your data world :).
+
+#GLGV #GeekLifeGoodVibes
