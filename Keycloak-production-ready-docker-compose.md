@@ -1,4 +1,4 @@
-## Docker Compose file
+## Docker Compose file (docker-compose.yml)
 
 ```yml
 services:
@@ -49,7 +49,7 @@ networks:
 
 ---
 
-## Environment file
+## Environment file (.env)
 
 ```env
 # Keycloak temporary Admin user Credentials to be changed
