@@ -1,3 +1,4 @@
+```yml
 services:
     it-tools:
         image: 'corentinth/it-tools:latest'
@@ -12,3 +13,4 @@ networks:
   ittools:
     external: false
     name: ittools
+```
