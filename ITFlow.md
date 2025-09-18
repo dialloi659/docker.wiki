@@ -1,23 +1,3 @@
-## .env
-
-```env
-ITFLOW_NAME=ITFlow
-ITFLOW_URL=itflow.domain.com
-ITFLOW_PORT=8080
-ITFLOW_REPO=github.com/itflow-org/itflow
-ITFLOW_REPO_BRANCH=master
-ITFLOW_LOG_LEVEL=info
-ITFLOW_DB_HOST=itflow-db
-ITFLOW_DB_PASS=12345Paswword
-
-# DATABASE
-
-MARIADB_RANDOM_ROOT_PASSWORD=false
-MARIADB_DATABASE=itflow
-MARIADB_USER=sssflm89
-```
----
-
 ## docker-compose.yml
 
 ```yml
@@ -61,4 +41,24 @@ networks:
   itflow:
     name: itflow
     external: false
+```
+---
+
+## .env
+
+```env
+ITFLOW_NAME=ITFlow
+ITFLOW_URL=itflow.domain.com
+ITFLOW_PORT=8080
+ITFLOW_REPO=github.com/itflow-org/itflow
+ITFLOW_REPO_BRANCH=master
+ITFLOW_LOG_LEVEL=info
+ITFLOW_DB_HOST=itflow-db
+ITFLOW_DB_PASS=12345Paswword
+
+# DATABASE
+
+MARIADB_RANDOM_ROOT_PASSWORD=false
+MARIADB_DATABASE=itflow
+MARIADB_USER=sssflm89
 ```
