@@ -22,6 +22,8 @@ networks:
 ```
 ---
 
+**Generate random 64-bytes base64-encoded secret to be used in the .env as SECRET_ENCRYPTION_KEY variable**
+
 ### .env
 
 ```env
